@@ -37,6 +37,8 @@ Switch to drawing mode from design mode
 
 ## OUTPUT
 
+<img width="1489" height="1056" alt="WhatsApp Image 2026-12-09 at 1 15 46 AM" src="https://github.com/user-attachments/assets/3e2cbdd8-8123-48e9-b281-5015a4e12a80" />
+
 
 ## RESULT:
 Thus, the given 3D model is converted into orthographic view.
